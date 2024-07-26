@@ -1,6 +1,6 @@
 # Airbnb Listings Data Analysis
 
-An exploratory data analysis (EDA) project analyzing Airbnb listings data for a specific city. The project focuses on various factors such as price, availability, location, and property types to uncover trends and insights within the dataset.
+An exploratory data analysis (EDA) project analyzing Airbnb listings data for Amsterdam. The project focuses on various factors such as price, availability, location, and property types to uncover trends and insights within the dataset.
 
 ## Table of Contents
 
@@ -15,7 +15,7 @@ An exploratory data analysis (EDA) project analyzing Airbnb listings data for a 
 
 ## Project Overview
 
-This project involves performing an exploratory data analysis (EDA) on Airbnb listings data for a specific city. The analysis aims to identify trends, patterns, and insights within the dataset related to factors such as price, availability, location, and property types.
+Through exploratory data analysis of the Airbnb listings dataset for Amsterdam, we found that the highest average prices occurred in 2023 and the lowest in 2014. Prices were highest in April and lowest in March, while availability peaked in June and dipped in September.
 
 ## Data Collection
 
@@ -45,8 +45,12 @@ In this project, an exploratory data analysis of Airbnb listings data was conduc
 
 Contributions are welcome! If you have suggestions, improvements, or additional content to contribute, feel free to open issues, submit pull requests, or provide feedback. 
 
+[![GitHub watchers](https://img.shields.io/github/watchers/elsayedelmandoh/Airbnb-Listing-EDA.svg?style=social&label=Watch)](https://GitHub.com/elsayedelmandoh/Airbnb-Listing-EDA/watchers/?WT.mc_id=academic-105485-koreyst)
+[![GitHub forks](https://img.shields.io/github/forks/elsayedelmandoh/Airbnb-Listing-EDA.svg?style=social&label=Fork)](https://GitHub.com/elsayedelmandoh/Airbnb-Listing-EDA/network/?WT.mc_id=academic-105485-koreyst)
+[![GitHub stars](https://img.shields.io/github/stars/elsayedelmandoh/Airbnb-Listing-EDA.svg?style=social&label=Star)](https://GitHub.com/elsayedelmandoh/Airbnb-Listing-EDA/stargazers/?WT.mc_id=academic-105485-koreyst)
+
 ## Author
 
-This repository is maintained by Elsayed Elmandoh, an AI Engineer passionate. You can connect with Elsayed on [LinkedIn](https://www.linkedin.com/in/elsayed-elmandoh-77544428a/) or follow him on [Twitter](https://twitter.com/elsayedelmandoo) for updates and discussions related to Data Analysis.
+This repository is maintained by Elsayed Elmandoh, an AI Engineer. You can connect with Elsayed on [LinkedIn and Twitter/X](https://linktr.ee/elsayedelmandoh) for updates and discussions related to Machine learning, deep learning and NLP.
 
-Happy coding and Data Analysis!
+Happy coding!
